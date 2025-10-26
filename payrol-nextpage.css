@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    background-color: rgb(25, 13, 34);
+}
+.box{
+    margin-top: 50px;
+    background-color: #D6B9FC;
+    height: 500px;
+    width: 800px;
+    border: 5px solid #50207A;
+    border-radius: 10px;
+}
+.title-container{
+    color: #50207A;
+    margin-top: 15px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: center;
+    font-size: 25px;
+}
+.info-container, .info-container2, .info-container3, .total-container, .netpay-container{
+    width: 600px;
+    font-size: 25px;
+    margin-left: 30px;
+    margin-top: none;
+    margin-bottom: 12px;
+    color: #50207A;
+}
